@@ -1,0 +1,23 @@
+[
+  {
+    "id": "nocode-workshop",
+    "title": "No-Code Workshop: Building Apps with Retable",
+    "date": "2027-02-18",
+    "location": "Engineering Building, Room B-204",
+    "capacity": 40
+  },
+  {
+    "id": "api-101",
+    "title": "API 101: Your First REST Integration",
+    "date": "2027-03-04",
+    "location": "Computer Lab 2",
+    "capacity": 25
+  },
+  {
+    "id": "career-talk",
+    "title": "Career Talk: Interning at a Startup",
+    "date": "2027-03-20",
+    "location": "Conference Hall",
+    "capacity": 120
+  }
+]

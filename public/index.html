@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Registration</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>Event Registration</h1>
+        <p>Pick the event you want to attend and fill in the form.</p>
+      </div>
+      <span id="mode" class="badge">Connecting…</span>
+    </header>
+
+    <main>
+      <form id="form" class="card" novalidate>
+        <fieldset class="events" id="events">
+          <legend>Event</legend>
+          <p class="msg">Loading events…</p>
+        </fieldset>
+
+        <div class="fields" id="fields">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+          </div>
+          <div class="field full">
+            <label for="department">Department</label>
+            <input id="department" name="department" type="text" maxlength="80" required>
+          </div>
+          <div class="field full">
+            <label for="note">Note <span class="optional">(optional)</span></label>
+            <textarea id="note" name="note" maxlength="300"></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="submit" type="submit">Register</button>
+          <p id="error" class="msg error" role="alert"></p>
+        </div>
+      </form>
+
+      <section id="done" class="card notice hidden" aria-live="polite">
+        <h2>You're registered</h2>
+        <p id="done-text"></p>
+        <div class="actions">
+          <button id="again" type="button">New registration</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span id="storage"></span> <a href="/admin">Admin panel</a>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

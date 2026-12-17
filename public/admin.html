@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel - Event Registration</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="top">
+      <div>
+        <h1>Admin Panel</h1>
+        <p>Review registrations and mark attendance.</p>
+      </div>
+      <span id="mode" class="badge">Connecting…</span>
+    </header>
+
+    <main>
+      <form id="login" class="card">
+        <div class="login">
+          <div class="field">
+            <label for="key">Admin password</label>
+            <input id="key" type="password" autocomplete="current-password" required>
+          </div>
+          <button type="submit">Sign in</button>
+        </div>
+        <p id="login-error" class="msg error" role="alert"></p>
+      </form>
+
+      <div id="panel" class="hidden">
+        <section class="tiles" aria-label="Summary">
+          <div class="tile"><div class="label">Total registrations</div><div class="value" id="stat-total">0</div></div>
+          <div class="tile"><div class="label">Attended</div><div class="value" id="stat-attended">0</div></div>
+          <div class="tile"><div class="label">Attendance rate</div><div class="value" id="stat-rate">0%</div></div>
+        </section>
+
+        <section class="card">
+          <h2>Capacity</h2>
+          <div class="capacity" id="capacity"></div>
+        </section>
+
+        <section class="card">
+          <h2>Registrations</h2>
+          <div class="toolbar">
+            <input id="search" type="search" placeholder="Search by name, email or department" aria-label="Search registrations">
+            <select id="event-filter" aria-label="Filter by event"></select>
+            <button id="refresh" type="button" class="ghost">Refresh</button>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Attendee</th>
+                  <th>Department</th>
+                  <th>Event</th>
+                  <th>Registered at</th>
+                  <th class="center">Attended</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <p id="empty" class="empty hidden">No registrations to show.</p>
+          <p id="panel-error" class="msg error" role="alert"></p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot"><a href="/">Back to the registration form</a></footer>
+  </div>
+  <script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "retable-event-registration",
+  "version": "1.0.0",
+  "description": "Event registration app designed to use Retable as its database",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node scripts/setup.js",
+    "test": "node --test test/app.test.js"
+  }
+}
